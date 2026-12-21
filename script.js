@@ -47,10 +47,10 @@ const body=$('#cbody'),sug=$('#sug');let started=false,asked=0;
 const add=(t,c)=>{const d=document.createElement('div');d.className='msg '+c;d.textContent=t;body.append(d);body.scrollTop=body.scrollHeight};
 function show(k){const f=flows[k];add(f.t,'bot');sug.innerHTML='';f.s.forEach(x=>{const b=document.createElement('button');b.textContent=x;b.onclick=()=>pickOpt(x);sug.append(b)})}
 function end(){add('This conversation has been ended. Please contact our customer support for more details','bot');
- sug.innerHTML='<a href="tel:+971551686939" class="btn btn-call w-100"><i class="fa-solid fa-phone-volume"></i> Call customer support</a>'}
+ sug.innerHTML='<a href="tel:+923342025025" class="btn btn-call w-100"><i class="fa-solid fa-phone-volume"></i> Call customer support</a>'}
 function pickOpt(x){add(x,'me');
- if(x==='Call now'){location.href='tel:+971551686939';return end()}
- if(x==='WhatsApp'){window.open('https://wa.me/971551686939','_blank');return end()}
+ if(x==='Call now'){location.href='tel:+923342025025';return end()}
+ if(x==='WhatsApp'){window.open('https://wa.me/923342025025','_blank');return end()}
  if(x==='End chat')return end();
  asked++; if(asked>=4&&x!=='Book now'){show('Pricing');return}  /* nudge toward booking after 4 questions */
  show(flows[x]?x:'Not now')}
