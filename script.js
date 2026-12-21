@@ -40,7 +40,7 @@ const flows={
  Pricing:{t:"You get one fixed price before pickup. First delivery today is 15% off with code DSD15, and the offer ends at midnight.",s:['Book now','How fast?','Coverage']},
  'How fast?':{t:"Dubai: 30 to 60 minutes. Other emirates: same day. Want a rider now?",s:['Book now','Coverage','Pricing']},
  Coverage:{t:"All seven emirates, 24/7: Dubai, Abu Dhabi, Sharjah, Ajman, RAK, Fujairah and UAQ.",s:['Book now','Pricing']},
- 'Book now':{t:"Great choice! Call or WhatsApp +971 55 168 6939 and mention DSD15 to save 15%.",s:['Call now','WhatsApp','End chat']},
+ 'Book now':{t:"Great choice! Call or WhatsApp +923342025025 and mention DSD15 to save 15%.",s:['Call now','WhatsApp','End chat']},
  'Not now':{t:"No problem. Keep our number handy: late-night cravings and urgent documents are our speciality.",s:['Book now','End chat']}
 };
 const body=$('#cbody'),sug=$('#sug');let started=false,asked=0;
